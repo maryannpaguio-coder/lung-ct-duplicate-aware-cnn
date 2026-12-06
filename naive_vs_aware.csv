@@ -1,0 +1,13 @@
+Model,Protocol,Accuracy,Macro-F1
+EfficientNetB0,Random 60/20/20 (duplicates kept),0.878 ± 0.010,0.883 ± 0.009
+EfficientNetB0,Duplicate-aware grouped 5-fold,0.852 ± 0.023,0.861 ± 0.010
+EfficientNetB0,Provided split (duplicates kept),0.803 ± 0.017,0.819 ± 0.015
+MobileNetV2,Random 60/20/20 (duplicates kept),0.891 ± 0.017,0.895 ± 0.016
+MobileNetV2,Duplicate-aware grouped 5-fold,0.832 ± 0.037,0.837 ± 0.025
+MobileNetV2,Provided split (duplicates kept),0.727 ± 0.039,0.741 ± 0.041
+MobileNetV3Large,Random 60/20/20 (duplicates kept),0.912 ± 0.022,0.916 ± 0.021
+MobileNetV3Large,Duplicate-aware grouped 5-fold,0.876 ± 0.034,0.880 ± 0.026
+MobileNetV3Large,Provided split (duplicates kept),0.715 ± 0.015,0.727 ± 0.016
+ResNet50,Random 60/20/20 (duplicates kept),0.891 ± 0.030,0.897 ± 0.029
+ResNet50,Duplicate-aware grouped 5-fold,0.839 ± 0.045,0.846 ± 0.040
+ResNet50,Provided split (duplicates kept),0.726 ± 0.021,0.749 ± 0.019

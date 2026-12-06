@@ -1,0 +1,1001 @@
+file,class,provided_partition,collapse_set,status
+000108 (3).png,Adenocarcinoma,test,0,kept
+000109 (2).png,Adenocarcinoma,test,1,kept
+000109 (4).png,Adenocarcinoma,test,2,kept
+000109 (5).png,Adenocarcinoma,test,3,kept
+000112 (2).png,Adenocarcinoma,test,4,kept
+000113 (7).png,Adenocarcinoma,test,5,kept
+000114 (5).png,Adenocarcinoma,test,6,kept
+000114.png,Adenocarcinoma,test,7,kept
+000115 (4).png,Adenocarcinoma,test,8,kept
+000115 (8).png,Adenocarcinoma,test,9,kept
+000115.png,Adenocarcinoma,test,10,kept
+000116 (5).png,Adenocarcinoma,test,11,kept
+000116 (7).png,Adenocarcinoma,test,12,kept
+000116 (9).png,Adenocarcinoma,test,13,kept
+000117 (4).png,Adenocarcinoma,test,14,kept
+000117 (8).png,Adenocarcinoma,test,15,kept
+000117.png,Adenocarcinoma,test,16,kept
+000118 (5).png,Adenocarcinoma,test,17,kept
+000118 (7).png,Adenocarcinoma,test,18,kept
+000119 (4).png,Adenocarcinoma,test,19,kept
+000119 (5).png,Adenocarcinoma,test,20,kept
+000119 (6).png,Adenocarcinoma,test,21,kept
+000120.png,Adenocarcinoma,test,22,kept
+000121 (6).png,Adenocarcinoma,test,23,kept
+000121 (7).png,Adenocarcinoma,test,24,kept
+000121.png,Adenocarcinoma,test,25,kept
+000122 (4).png,Adenocarcinoma,test,26,kept
+000122.png,Adenocarcinoma,test,27,kept
+000123 (4).png,Adenocarcinoma,test,28,kept
+000123 (6).png,Adenocarcinoma,test,29,kept
+000123 (9).png,Adenocarcinoma,test,30,kept
+000124 (6).png,Adenocarcinoma,test,31,kept
+000124 (9).png,Adenocarcinoma,test,32,kept
+000125 (2).png,Adenocarcinoma,test,33,kept
+000125 (4).png,Adenocarcinoma,test,34,kept
+000125 (5).png,Adenocarcinoma,test,35,kept
+000125 (6).png,Adenocarcinoma,test,36,kept
+000125 (8).png,Adenocarcinoma,test,37,kept
+000126 (6).png,Adenocarcinoma,test,38,kept
+000127 (5).png,Adenocarcinoma,test,39,kept
+000128 (5).png,Adenocarcinoma,test,40,kept
+000129 (5).png,Adenocarcinoma,test,41,kept
+000129.png,Adenocarcinoma,test,42,kept
+000130 (6).png,Adenocarcinoma,test,43,kept
+000131 (2).png,Adenocarcinoma,test,44,kept
+000132 (2).png,Adenocarcinoma,test,45,kept
+000132 (7).png,Adenocarcinoma,test,46,kept
+000132 (8).png,Adenocarcinoma,test,47,kept
+000132.png,Adenocarcinoma,test,48,kept
+000133 (2).png,Adenocarcinoma,test,49,kept
+000133 (4).png,Adenocarcinoma,test,50,kept
+000134 (2).png,Adenocarcinoma,test,51,kept
+000134 (9).png,Adenocarcinoma,test,52,kept
+000134.png,Adenocarcinoma,test,53,kept
+000135 (5).png,Adenocarcinoma,test,54,kept
+000136 (2).png,Adenocarcinoma,test,55,kept
+000136 (8).png,Adenocarcinoma,test,56,kept
+000137 (2).png,Adenocarcinoma,test,57,kept
+000137 (4).png,Adenocarcinoma,test,58,kept
+000137 (8).png,Adenocarcinoma,test,59,kept
+000138 (6).png,Adenocarcinoma,test,60,kept
+000138 (9).png,Adenocarcinoma,test,61,kept
+000139 (5).png,Adenocarcinoma,test,62,kept
+000139 (6).png,Adenocarcinoma,test,63,kept
+000139 (8).png,Adenocarcinoma,test,64,kept
+000139 (9).png,Adenocarcinoma,test,65,kept
+000139.png,Adenocarcinoma,test,66,kept
+000140.png,Adenocarcinoma,test,67,kept
+000141 (2).png,Adenocarcinoma,test,68,kept
+000142.png,Adenocarcinoma,test,69,kept
+000143 (5).png,Adenocarcinoma,test,70,kept
+000143 (6).png,Adenocarcinoma,test,71,kept
+000144 (2).png,Adenocarcinoma,test,72,kept
+000144 (5).png,Adenocarcinoma,test,73,kept
+000145 (9).png,Adenocarcinoma,test,74,kept
+000146 (3).png,Adenocarcinoma,test,75,kept
+000146 (6).png,Adenocarcinoma,test,76,kept
+000147.png,Adenocarcinoma,test,77,kept
+000148 (3).png,Adenocarcinoma,test,78,kept
+000148 (6).png,Adenocarcinoma,test,79,kept
+000148 (8).png,Adenocarcinoma,test,80,kept
+000148.png,Adenocarcinoma,test,81,kept
+000149 (2).png,Adenocarcinoma,test,82,kept
+000149 (4).png,Adenocarcinoma,test,83,kept
+000149 (7).png,Adenocarcinoma,test,84,kept
+000151 (5).png,Adenocarcinoma,test,85,kept
+000153 (5).png,Adenocarcinoma,test,86,kept
+000155 (4).png,Adenocarcinoma,test,87,kept
+000155.png,Adenocarcinoma,test,88,kept
+000156 (4).png,Adenocarcinoma,test,89,kept
+000157 (5).png,Adenocarcinoma,test,90,kept
+000157 (6).png,Adenocarcinoma,test,91,kept
+000158 (2).png,Adenocarcinoma,test,92,kept
+000158 (3).png,Adenocarcinoma,test,93,kept
+000158 (5).png,Adenocarcinoma,test,94,kept
+000158 (6).png,Adenocarcinoma,test,95,kept
+000158.png,Adenocarcinoma,test,96,kept
+000160 (4).png,Adenocarcinoma,test,97,kept
+000160 (6).png,Adenocarcinoma,test,98,kept
+000161 (4).png,Adenocarcinoma,test,99,kept
+000161 (5).png,Adenocarcinoma,test,100,kept
+000163 (3).png,Adenocarcinoma,test,101,kept
+000163 (7).png,Adenocarcinoma,test,102,kept
+000164 (5).png,Adenocarcinoma,test,103,kept
+000165 (6).png,Adenocarcinoma,test,104,kept
+000166 (2).png,Adenocarcinoma,test,105,kept
+000166 (3).png,Adenocarcinoma,test,106,kept
+000166 (4).png,Adenocarcinoma,test,107,kept
+000167 (3).png,Adenocarcinoma,test,108,kept
+000167 (8).png,Adenocarcinoma,test,109,kept
+000168 (3).png,Adenocarcinoma,test,110,kept
+000171 (5).png,Adenocarcinoma,test,111,kept
+000171.png,Adenocarcinoma,test,112,kept
+000172 (3).png,Adenocarcinoma,test,113,kept
+000173 (5).png,Adenocarcinoma,test,114,kept
+000173 (7).png,Adenocarcinoma,test,115,kept
+000174 (4).png,Adenocarcinoma,test,116,kept
+000176 (2).png,Adenocarcinoma,test,117,kept
+000177 (4).png,Adenocarcinoma,test,118,kept
+000177.png,Adenocarcinoma,test,119,kept
+000108.png,Large Cell Carcinoma,test,120,kept
+000110.png,Large Cell Carcinoma,test,121,kept
+000111 (2).png,Large Cell Carcinoma,test,122,kept
+000111.png,Large Cell Carcinoma,test,123,kept
+000113 (2).png,Large Cell Carcinoma,test,124,kept
+000113.png,Large Cell Carcinoma,test,125,kept
+000114.png,Large Cell Carcinoma,test,126,kept
+000115 (2).png,Large Cell Carcinoma,test,127,kept
+000116.png,Large Cell Carcinoma,test,128,kept
+000118.png,Large Cell Carcinoma,test,129,kept
+000120.png,Large Cell Carcinoma,test,130,kept
+000122.png,Large Cell Carcinoma,test,131,kept
+000123.png,Large Cell Carcinoma,test,132,kept
+000124 (2).png,Large Cell Carcinoma,test,133,kept
+000126.png,Large Cell Carcinoma,test,134,kept
+000127 (2).png,Large Cell Carcinoma,test,135,kept
+000128 (2).png,Large Cell Carcinoma,test,136,kept
+000128.png,Large Cell Carcinoma,test,137,kept
+000130.png,Large Cell Carcinoma,test,138,kept
+000131 (2).png,Large Cell Carcinoma,test,139,kept
+000131.png,Large Cell Carcinoma,test,140,kept
+000132 (2).png,Large Cell Carcinoma,test,141,kept
+000133 (2).png,Large Cell Carcinoma,test,142,kept
+000133.png,Large Cell Carcinoma,test,143,kept
+000136 (2).png,Large Cell Carcinoma,test,144,kept
+000137.png,Large Cell Carcinoma,test,145,kept
+000138 (2).png,Large Cell Carcinoma,test,146,kept
+000141.png,Large Cell Carcinoma,test,147,kept
+000143.png,Large Cell Carcinoma,test,148,kept
+000147 (2).png,Large Cell Carcinoma,test,149,kept
+000148 (2).png,Large Cell Carcinoma,test,150,kept
+000148.png,Large Cell Carcinoma,test,151,kept
+000149.png,Large Cell Carcinoma,test,152,kept
+000150.png,Large Cell Carcinoma,test,153,kept
+000154 (2).png,Large Cell Carcinoma,test,154,kept
+000154.png,Large Cell Carcinoma,test,155,kept
+000155.png,Large Cell Carcinoma,test,156,kept
+000158.png,Large Cell Carcinoma,test,157,kept
+000159 (2).png,Large Cell Carcinoma,test,158,kept
+000159.png,Large Cell Carcinoma,test,159,kept
+000160.png,Large Cell Carcinoma,test,160,kept
+000162.png,Large Cell Carcinoma,test,161,kept
+000163.png,Large Cell Carcinoma,test,162,kept
+000169.png,Large Cell Carcinoma,test,163,kept
+000170.png,Large Cell Carcinoma,test,164,kept
+000171.png,Large Cell Carcinoma,test,165,kept
+000172 (2).png,Large Cell Carcinoma,test,166,kept
+000172.png,Large Cell Carcinoma,test,167,kept
+000173 (2).png,Large Cell Carcinoma,test,168,kept
+000173.png,Large Cell Carcinoma,test,169,kept
+000174.png,Large Cell Carcinoma,test,170,kept
+10 (2) - Copy.png,Normal,test,171,kept
+10 (2).png,Normal,test,171,collapsed
+10 - Copy (2) - Copy.png,Normal,test,172,kept
+10 - Copy (2).png,Normal,test,172,collapsed
+10 - Copy (3).png,Normal,test,171,collapsed
+10 - Copy - Copy.png,Normal,test,172,collapsed
+10 - Copy.png,Normal,test,172,collapsed
+10.png,Normal,test,171,collapsed
+11 (2) - Copy.png,Normal,test,173,kept
+11 (2).png,Normal,test,173,collapsed
+11 - Copy (2) - Copy.png,Normal,test,174,kept
+11 - Copy (2).png,Normal,test,174,collapsed
+11 - Copy (3).png,Normal,test,173,collapsed
+11 - Copy - Copy.png,Normal,test,174,collapsed
+11 - Copy.png,Normal,test,174,collapsed
+11.png,Normal,test,173,collapsed
+12 (2) - Copy.png,Normal,test,175,kept
+12 (2).png,Normal,test,175,collapsed
+12 - Copy (2) - Copy.png,Normal,test,176,kept
+12 - Copy (2).png,Normal,test,176,collapsed
+12 - Copy (3).png,Normal,test,177,kept
+12 - Copy - Copy.png,Normal,test,178,kept
+12 - Copy.png,Normal,test,178,collapsed
+21.png,Normal,test,179,kept
+22.png,Normal,test,180,kept
+23.png,Normal,test,181,kept
+24 - Copy.png,Normal,test,182,kept
+24.png,Normal,test,182,collapsed
+25.png,Normal,test,183,kept
+6 (2) - Copy.png,Normal,test,184,kept
+6 (2).png,Normal,test,184,collapsed
+6 - Copy (2) - Copy.png,Normal,test,185,kept
+6 - Copy (2).png,Normal,test,185,collapsed
+6 - Copy (3).png,Normal,test,184,collapsed
+6 - Copy.png,Normal,test,185,collapsed
+6.png,Normal,test,184,collapsed
+7 (2) - Copy.png,Normal,test,186,kept
+7 (2).png,Normal,test,186,collapsed
+7 - Copy (2) - Copy.png,Normal,test,187,kept
+7 - Copy (2).png,Normal,test,187,collapsed
+7 - Copy (3).png,Normal,test,186,collapsed
+7 - Copy - Copy.png,Normal,test,187,collapsed
+7 - Copy.png,Normal,test,187,collapsed
+7.png,Normal,test,186,collapsed
+8 (2) - Copy.png,Normal,test,188,kept
+8 (2).png,Normal,test,188,collapsed
+8 - Copy (2) - Copy.png,Normal,test,189,kept
+8 - Copy (2).png,Normal,test,189,collapsed
+8 - Copy (3).png,Normal,test,188,collapsed
+8 - Copy - Copy.png,Normal,test,189,collapsed
+8 - Copy.png,Normal,test,189,collapsed
+8.png,Normal,test,188,collapsed
+normal - Copy.png,Normal,test,190,kept
+normal.png,Normal,test,191,kept
+000108 (6).png,Squamous Cell Carcinoma,test,192,kept
+000110 (2).png,Squamous Cell Carcinoma,test,193,kept
+000111.png,Squamous Cell Carcinoma,test,194,kept
+000112.png,Squamous Cell Carcinoma,test,195,kept
+000114 (2).png,Squamous Cell Carcinoma,test,196,kept
+000114 (3).png,Squamous Cell Carcinoma,test,197,kept
+000115 (4).png,Squamous Cell Carcinoma,test,198,kept
+000115 (5).png,Squamous Cell Carcinoma,test,199,kept
+000116 (5).png,Squamous Cell Carcinoma,test,200,kept
+000117 (2).png,Squamous Cell Carcinoma,test,201,kept
+000117 (3).png,Squamous Cell Carcinoma,test,202,kept
+000117 (5).png,Squamous Cell Carcinoma,test,203,kept
+000118 (3).png,Squamous Cell Carcinoma,test,204,kept
+000118 (4).png,Squamous Cell Carcinoma,test,205,kept
+000119 (4).png,Squamous Cell Carcinoma,test,206,kept
+000119.png,Squamous Cell Carcinoma,test,207,kept
+000120 (2).png,Squamous Cell Carcinoma,test,208,kept
+000120 (3).png,Squamous Cell Carcinoma,test,209,kept
+000120 (5).png,Squamous Cell Carcinoma,test,210,kept
+000121 (5).png,Squamous Cell Carcinoma,test,211,kept
+000121.png,Squamous Cell Carcinoma,test,212,kept
+000122 (6).png,Squamous Cell Carcinoma,test,213,kept
+000122.png,Squamous Cell Carcinoma,test,214,kept
+000124 (4).png,Squamous Cell Carcinoma,test,215,kept
+000124 (5).png,Squamous Cell Carcinoma,test,216,kept
+000124.png,Squamous Cell Carcinoma,test,217,kept
+000125 (2).png,Squamous Cell Carcinoma,test,218,kept
+000125 (6).png,Squamous Cell Carcinoma,test,219,kept
+000125.png,Squamous Cell Carcinoma,test,220,kept
+000126 (4).png,Squamous Cell Carcinoma,test,221,kept
+000127 (2).png,Squamous Cell Carcinoma,test,222,kept
+000127 (6).png,Squamous Cell Carcinoma,test,223,kept
+000127.png,Squamous Cell Carcinoma,test,224,kept
+000129 (2).png,Squamous Cell Carcinoma,test,225,kept
+000129 (6).png,Squamous Cell Carcinoma,test,226,kept
+000130 (4).png,Squamous Cell Carcinoma,test,227,kept
+000131 (6).png,Squamous Cell Carcinoma,test,228,kept
+000132 (4).png,Squamous Cell Carcinoma,test,229,kept
+000133 (2).png,Squamous Cell Carcinoma,test,230,kept
+000133 (3).png,Squamous Cell Carcinoma,test,231,kept
+000134 (5).png,Squamous Cell Carcinoma,test,232,kept
+000135 (4).png,Squamous Cell Carcinoma,test,233,kept
+000135.png,Squamous Cell Carcinoma,test,234,kept
+000136 (4).png,Squamous Cell Carcinoma,test,235,kept
+000136 (6).png,Squamous Cell Carcinoma,test,236,kept
+000137 (3).png,Squamous Cell Carcinoma,test,237,kept
+000137.png,Squamous Cell Carcinoma,test,238,kept
+000139 (4).png,Squamous Cell Carcinoma,test,239,kept
+000139 (5).png,Squamous Cell Carcinoma,test,240,kept
+000139 (6).png,Squamous Cell Carcinoma,test,241,kept
+000141 (2).png,Squamous Cell Carcinoma,test,242,kept
+000141 (4).png,Squamous Cell Carcinoma,test,243,kept
+000142 (5).png,Squamous Cell Carcinoma,test,244,kept
+000142 (6).png,Squamous Cell Carcinoma,test,245,kept
+000144 (5).png,Squamous Cell Carcinoma,test,246,kept
+000145 (6).png,Squamous Cell Carcinoma,test,247,kept
+000146 (6).png,Squamous Cell Carcinoma,test,248,kept
+000148 (3).png,Squamous Cell Carcinoma,test,249,kept
+000148 (4).png,Squamous Cell Carcinoma,test,250,kept
+000149 (4).png,Squamous Cell Carcinoma,test,251,kept
+000151 (6).png,Squamous Cell Carcinoma,test,252,kept
+000151.png,Squamous Cell Carcinoma,test,253,kept
+000153 (3).png,Squamous Cell Carcinoma,test,254,kept
+000153 (4).png,Squamous Cell Carcinoma,test,255,kept
+000153.png,Squamous Cell Carcinoma,test,256,kept
+000154 (2).png,Squamous Cell Carcinoma,test,257,kept
+000154 (3).png,Squamous Cell Carcinoma,test,258,kept
+000154 (4).png,Squamous Cell Carcinoma,test,259,kept
+000155 (3).png,Squamous Cell Carcinoma,test,260,kept
+000155.png,Squamous Cell Carcinoma,test,261,kept
+000156 (2).png,Squamous Cell Carcinoma,test,262,kept
+000157 (6).png,Squamous Cell Carcinoma,test,263,kept
+000158 (4).png,Squamous Cell Carcinoma,test,264,kept
+000158 (6).png,Squamous Cell Carcinoma,test,265,kept
+000159 (5).png,Squamous Cell Carcinoma,test,266,kept
+000160 (4).png,Squamous Cell Carcinoma,test,267,kept
+000162 (2).png,Squamous Cell Carcinoma,test,268,kept
+000162.png,Squamous Cell Carcinoma,test,269,kept
+000163 (4).png,Squamous Cell Carcinoma,test,270,kept
+000163 (5).png,Squamous Cell Carcinoma,test,271,kept
+000163 (6).png,Squamous Cell Carcinoma,test,272,kept
+000164 (5).png,Squamous Cell Carcinoma,test,273,kept
+000166 (4).png,Squamous Cell Carcinoma,test,274,kept
+000167 (2).png,Squamous Cell Carcinoma,test,275,kept
+000168 (2).png,Squamous Cell Carcinoma,test,276,kept
+000169 (6).png,Squamous Cell Carcinoma,test,277,kept
+000170 (2).png,Squamous Cell Carcinoma,test,278,kept
+000172 (6).png,Squamous Cell Carcinoma,test,279,kept
+000174 (3).png,Squamous Cell Carcinoma,test,280,kept
+000177 (3).png,Squamous Cell Carcinoma,test,281,kept
+000000 (6).png,Adenocarcinoma,train,282,kept
+000005 (3).png,Adenocarcinoma,train,283,kept
+000005 (9).png,Adenocarcinoma,train,284,kept
+000008 (10).png,Adenocarcinoma,train,285,kept
+000009 (3).png,Adenocarcinoma,train,286,kept
+000009 (7).png,Adenocarcinoma,train,287,kept
+000013 (4).png,Adenocarcinoma,train,288,kept
+000013 (8).png,Adenocarcinoma,train,289,kept
+000014 (7).png,Adenocarcinoma,train,290,kept
+000015 (10).png,Adenocarcinoma,train,291,kept
+000015 (4).png,Adenocarcinoma,train,292,kept
+000015 (9).png,Adenocarcinoma,train,293,kept
+000016 (9).png,Adenocarcinoma,train,294,kept
+000017 (6).png,Adenocarcinoma,train,295,kept
+000017 (8).png,Adenocarcinoma,train,296,kept
+000018 (5).png,Adenocarcinoma,train,297,kept
+000019 (5).png,Adenocarcinoma,train,298,kept
+000020 (10).png,Adenocarcinoma,train,299,kept
+000020 (5).png,Adenocarcinoma,train,300,kept
+000020 (6).png,Adenocarcinoma,train,301,kept
+000021 (3).png,Adenocarcinoma,train,302,kept
+000021 (4).png,Adenocarcinoma,train,303,kept
+000021 (5).png,Adenocarcinoma,train,304,kept
+000021 (6).png,Adenocarcinoma,train,305,kept
+000021 (8).png,Adenocarcinoma,train,306,kept
+000022 (10).png,Adenocarcinoma,train,307,kept
+000022 (2).png,Adenocarcinoma,train,308,kept
+000022 (8).png,Adenocarcinoma,train,309,kept
+000022 (9).png,Adenocarcinoma,train,310,kept
+000022.png,Adenocarcinoma,train,311,kept
+000023 (10).png,Adenocarcinoma,train,312,kept
+000023 (5).png,Adenocarcinoma,train,313,kept
+000023 (7).png,Adenocarcinoma,train,314,kept
+000023 (9).png,Adenocarcinoma,train,315,kept
+000024 (10).png,Adenocarcinoma,train,316,kept
+000024 (6).png,Adenocarcinoma,train,317,kept
+000024 (7).png,Adenocarcinoma,train,318,kept
+000024.png,Adenocarcinoma,train,319,kept
+000025 (6).png,Adenocarcinoma,train,320,kept
+000026 (10).png,Adenocarcinoma,train,321,kept
+000026 (3).png,Adenocarcinoma,train,322,kept
+000027 (4).png,Adenocarcinoma,train,323,kept
+000027 (6).png,Adenocarcinoma,train,324,kept
+000029 (4).png,Adenocarcinoma,train,325,kept
+000029 (5).png,Adenocarcinoma,train,326,kept
+000029 (9).png,Adenocarcinoma,train,327,kept
+000030 (4).png,Adenocarcinoma,train,328,kept
+000031 (3).png,Adenocarcinoma,train,329,kept
+000032 (8).png,Adenocarcinoma,train,330,kept
+000033 (9).png,Adenocarcinoma,train,331,kept
+000034 (6).png,Adenocarcinoma,train,332,kept
+000035 (4).png,Adenocarcinoma,train,333,kept
+000035 (5).png,Adenocarcinoma,train,334,kept
+000035 (6).png,Adenocarcinoma,train,335,kept
+000035 (8).png,Adenocarcinoma,train,336,kept
+000036 (6).png,Adenocarcinoma,train,337,kept
+000036 (7).png,Adenocarcinoma,train,338,kept
+000040 (10).png,Adenocarcinoma,train,339,kept
+000040 (3).png,Adenocarcinoma,train,340,kept
+000040 (5).png,Adenocarcinoma,train,341,kept
+000041 (2).png,Adenocarcinoma,train,342,kept
+000041 (4).png,Adenocarcinoma,train,343,kept
+000041 (7).png,Adenocarcinoma,train,344,kept
+000041 (8).png,Adenocarcinoma,train,345,kept
+000042 (10).png,Adenocarcinoma,train,346,kept
+000044 (10).png,Adenocarcinoma,train,347,kept
+000044 (9).png,Adenocarcinoma,train,348,kept
+000046 (5).png,Adenocarcinoma,train,349,kept
+000048 (8).png,Adenocarcinoma,train,350,kept
+000048.png,Adenocarcinoma,train,351,kept
+000049 (5).png,Adenocarcinoma,train,352,kept
+000049 (9).png,Adenocarcinoma,train,353,kept
+000050 (3).png,Adenocarcinoma,train,354,kept
+000050 (5).png,Adenocarcinoma,train,355,kept
+000050 (7).png,Adenocarcinoma,train,356,kept
+000050 (8).png,Adenocarcinoma,train,357,kept
+000051 (3).png,Adenocarcinoma,train,358,kept
+000051 (4).png,Adenocarcinoma,train,359,kept
+000052 (10).png,Adenocarcinoma,train,360,kept
+000054 (5).png,Adenocarcinoma,train,361,kept
+000054 (6).png,Adenocarcinoma,train,362,kept
+000054 (7).png,Adenocarcinoma,train,363,kept
+000054.png,Adenocarcinoma,train,364,kept
+000055 (2).png,Adenocarcinoma,train,365,kept
+000056 (7).png,Adenocarcinoma,train,366,kept
+000057 (2).png,Adenocarcinoma,train,367,kept
+000057.png,Adenocarcinoma,train,368,kept
+000058 (4).png,Adenocarcinoma,train,369,kept
+000058 (5).png,Adenocarcinoma,train,370,kept
+000059 (7).png,Adenocarcinoma,train,371,kept
+000061.png,Adenocarcinoma,train,372,kept
+000063 (3).png,Adenocarcinoma,train,373,kept
+000063 (5).png,Adenocarcinoma,train,374,kept
+000063 (7).png,Adenocarcinoma,train,375,kept
+000065 (3).png,Adenocarcinoma,train,376,kept
+000065 (8).png,Adenocarcinoma,train,377,kept
+000065 (9).png,Adenocarcinoma,train,378,kept
+000066 (10).png,Adenocarcinoma,train,379,kept
+000066 (9).png,Adenocarcinoma,train,380,kept
+000067 (10).png,Adenocarcinoma,train,381,kept
+000067.png,Adenocarcinoma,train,382,kept
+000068 (10).png,Adenocarcinoma,train,383,kept
+000068 (3).png,Adenocarcinoma,train,384,kept
+000068 (9).png,Adenocarcinoma,train,385,kept
+000069 (6).png,Adenocarcinoma,train,386,kept
+000071 (3).png,Adenocarcinoma,train,387,kept
+000072 (10).png,Adenocarcinoma,train,388,kept
+000074 (5).png,Adenocarcinoma,train,389,kept
+000075 (5).png,Adenocarcinoma,train,390,kept
+000077 (6).png,Adenocarcinoma,train,391,kept
+000077 (9).png,Adenocarcinoma,train,392,kept
+000078 (6).png,Adenocarcinoma,train,393,kept
+000079 (6).png,Adenocarcinoma,train,394,kept
+000080 (10).png,Adenocarcinoma,train,395,kept
+000080 (6).png,Adenocarcinoma,train,396,kept
+000081 (2).png,Adenocarcinoma,train,397,kept
+000083 (3).png,Adenocarcinoma,train,398,kept
+000083 (6).png,Adenocarcinoma,train,399,kept
+000084 (2).png,Adenocarcinoma,train,400,kept
+000084 (3).png,Adenocarcinoma,train,401,kept
+000084 (7).png,Adenocarcinoma,train,402,kept
+000084.png,Adenocarcinoma,train,403,kept
+000085 (10).png,Adenocarcinoma,train,404,kept
+000085 (4).png,Adenocarcinoma,train,405,kept
+000085 (7).png,Adenocarcinoma,train,406,kept
+000086 (3).png,Adenocarcinoma,train,407,kept
+000086 (8).png,Adenocarcinoma,train,408,kept
+000087 (4).png,Adenocarcinoma,train,409,kept
+000087 (8).png,Adenocarcinoma,train,410,kept
+000089 (8).png,Adenocarcinoma,train,411,kept
+000090 (2).png,Adenocarcinoma,train,412,kept
+000091 (3).png,Adenocarcinoma,train,413,kept
+000091 (7).png,Adenocarcinoma,train,414,kept
+000091.png,Adenocarcinoma,train,415,kept
+000092 (10).png,Adenocarcinoma,train,416,kept
+000093 (10).png,Adenocarcinoma,train,417,kept
+000093 (4).png,Adenocarcinoma,train,418,kept
+000093 (6).png,Adenocarcinoma,train,419,kept
+000095 (6).png,Adenocarcinoma,train,420,kept
+000095.png,Adenocarcinoma,train,421,kept
+000096 (7).png,Adenocarcinoma,train,422,kept
+000097 (10).png,Adenocarcinoma,train,423,kept
+000097 (2).png,Adenocarcinoma,train,424,kept
+000097 (3).png,Adenocarcinoma,train,425,kept
+000098 (5).png,Adenocarcinoma,train,426,kept
+000098 (8).png,Adenocarcinoma,train,427,kept
+000099 (7).png,Adenocarcinoma,train,428,kept
+000100 (10).png,Adenocarcinoma,train,429,kept
+000101 (7).png,Adenocarcinoma,train,430,kept
+000102 (2).png,Adenocarcinoma,train,431,kept
+000102 (3).png,Adenocarcinoma,train,432,kept
+000102 (7).png,Adenocarcinoma,train,433,kept
+000102.png,Adenocarcinoma,train,434,kept
+000103 (9).png,Adenocarcinoma,train,435,kept
+000104 (10).png,Adenocarcinoma,train,436,kept
+000104 (4).png,Adenocarcinoma,train,437,kept
+000105 (3).png,Adenocarcinoma,train,438,kept
+000105 (4).png,Adenocarcinoma,train,439,kept
+000105.png,Adenocarcinoma,train,440,kept
+000106 (10).png,Adenocarcinoma,train,441,kept
+000106 (4).png,Adenocarcinoma,train,442,kept
+000106 (8).png,Adenocarcinoma,train,443,kept
+000107 (9).png,Adenocarcinoma,train,444,kept
+000118 (4).png,Adenocarcinoma,train,445,kept
+000118 (6).png,Adenocarcinoma,train,446,kept
+000119 (10).png,Adenocarcinoma,train,447,kept
+000119 (4).png,Adenocarcinoma,train,448,kept
+000119 (5).png,Adenocarcinoma,train,449,kept
+000119 (6).png,Adenocarcinoma,train,450,kept
+000121 (10).png,Adenocarcinoma,train,451,kept
+000121 (9).png,Adenocarcinoma,train,452,kept
+000121.png,Adenocarcinoma,train,453,kept
+000122.png,Adenocarcinoma,train,454,kept
+ad1.png,Adenocarcinoma,train,455,kept
+ad10.png,Adenocarcinoma,train,456,kept
+ad11.png,Adenocarcinoma,train,457,kept
+ad12.png,Adenocarcinoma,train,458,kept
+ad13.png,Adenocarcinoma,train,459,kept
+ad14.png,Adenocarcinoma,train,460,kept
+ad15.png,Adenocarcinoma,train,461,kept
+ad16.png,Adenocarcinoma,train,462,kept
+ad17.png,Adenocarcinoma,train,463,kept
+ad18.png,Adenocarcinoma,train,464,kept
+ad19.png,Adenocarcinoma,train,465,kept
+ad2.png,Adenocarcinoma,train,466,kept
+ad20.png,Adenocarcinoma,train,467,kept
+ad21.png,Adenocarcinoma,train,462,collapsed
+ad22.png,Adenocarcinoma,train,468,kept
+ad3.png,Adenocarcinoma,train,456,collapsed
+ad4.png,Adenocarcinoma,train,469,kept
+ad5.png,Adenocarcinoma,train,470,kept
+ad6.png,Adenocarcinoma,train,471,kept
+ad7.png,Adenocarcinoma,train,472,kept
+ad8.png,Adenocarcinoma,train,473,kept
+ad9.png,Adenocarcinoma,train,474,kept
+000002.png,Large Cell Carcinoma,train,475,kept
+000003 (3).png,Large Cell Carcinoma,train,476,kept
+000003 (4).png,Large Cell Carcinoma,train,477,kept
+000009 (3).png,Large Cell Carcinoma,train,478,kept
+000009 (4).png,Large Cell Carcinoma,train,479,kept
+000010.png,Large Cell Carcinoma,train,480,kept
+000015.png,Large Cell Carcinoma,train,481,kept
+000016 (3).png,Large Cell Carcinoma,train,482,kept
+000016 (4).png,Large Cell Carcinoma,train,483,kept
+000017.png,Large Cell Carcinoma,train,484,kept
+000018 (2).png,Large Cell Carcinoma,train,485,kept
+000019 (3).png,Large Cell Carcinoma,train,486,kept
+000019 (4).png,Large Cell Carcinoma,train,487,kept
+000020 (3).png,Large Cell Carcinoma,train,488,kept
+000020 (4).png,Large Cell Carcinoma,train,489,kept
+000021.png,Large Cell Carcinoma,train,490,kept
+000023 (2).png,Large Cell Carcinoma,train,491,kept
+000024 (2).png,Large Cell Carcinoma,train,492,kept
+000026 (2).png,Large Cell Carcinoma,train,493,kept
+000026.png,Large Cell Carcinoma,train,494,kept
+000027 (2).png,Large Cell Carcinoma,train,495,kept
+000027.png,Large Cell Carcinoma,train,496,kept
+000031 (2).png,Large Cell Carcinoma,train,497,kept
+000031.png,Large Cell Carcinoma,train,498,kept
+000032.png,Large Cell Carcinoma,train,499,kept
+000033 (3).png,Large Cell Carcinoma,train,500,kept
+000033 (4).png,Large Cell Carcinoma,train,501,kept
+000034 (2).png,Large Cell Carcinoma,train,502,kept
+000039 (3).png,Large Cell Carcinoma,train,503,kept
+000039 (4).png,Large Cell Carcinoma,train,504,kept
+000040 (2).png,Large Cell Carcinoma,train,505,kept
+000041 (3).png,Large Cell Carcinoma,train,506,kept
+000041 (4).png,Large Cell Carcinoma,train,507,kept
+000041.png,Large Cell Carcinoma,train,508,kept
+000042 (2).png,Large Cell Carcinoma,train,509,kept
+000043 (2).png,Large Cell Carcinoma,train,510,kept
+000045.png,Large Cell Carcinoma,train,511,kept
+000046.png,Large Cell Carcinoma,train,512,kept
+000047 (2).png,Large Cell Carcinoma,train,513,kept
+000051.png,Large Cell Carcinoma,train,514,kept
+000055 (3).png,Large Cell Carcinoma,train,515,kept
+000055 (4).png,Large Cell Carcinoma,train,516,kept
+000055.png,Large Cell Carcinoma,train,517,kept
+000056 (3).png,Large Cell Carcinoma,train,518,kept
+000056 (4).png,Large Cell Carcinoma,train,519,kept
+000057 (3).png,Large Cell Carcinoma,train,520,kept
+000057 (4).png,Large Cell Carcinoma,train,521,kept
+000057.png,Large Cell Carcinoma,train,522,kept
+000058 (3).png,Large Cell Carcinoma,train,523,kept
+000058 (4).png,Large Cell Carcinoma,train,524,kept
+000059 (3).png,Large Cell Carcinoma,train,525,kept
+000059 (4).png,Large Cell Carcinoma,train,526,kept
+000060.png,Large Cell Carcinoma,train,527,kept
+000062 (2).png,Large Cell Carcinoma,train,528,kept
+000062 (3).png,Large Cell Carcinoma,train,529,kept
+000062 (4).png,Large Cell Carcinoma,train,530,kept
+000062.png,Large Cell Carcinoma,train,531,kept
+000063 (2).png,Large Cell Carcinoma,train,532,kept
+000063.png,Large Cell Carcinoma,train,533,kept
+000065 (2).png,Large Cell Carcinoma,train,534,kept
+000066 (2).png,Large Cell Carcinoma,train,535,kept
+000066.png,Large Cell Carcinoma,train,536,kept
+000068 (3).png,Large Cell Carcinoma,train,537,kept
+000068 (4).png,Large Cell Carcinoma,train,538,kept
+000068.png,Large Cell Carcinoma,train,539,kept
+000069.png,Large Cell Carcinoma,train,540,kept
+000071 (2).png,Large Cell Carcinoma,train,541,kept
+000072 (2).png,Large Cell Carcinoma,train,542,kept
+000073 (2).png,Large Cell Carcinoma,train,543,kept
+000076 (3).png,Large Cell Carcinoma,train,544,kept
+000076 (4).png,Large Cell Carcinoma,train,545,kept
+000077.png,Large Cell Carcinoma,train,546,kept
+000078 (3).png,Large Cell Carcinoma,train,547,kept
+000078 (4).png,Large Cell Carcinoma,train,548,kept
+000080.png,Large Cell Carcinoma,train,549,kept
+000081.png,Large Cell Carcinoma,train,550,kept
+000084 (2).png,Large Cell Carcinoma,train,551,kept
+000084.png,Large Cell Carcinoma,train,552,kept
+000089.png,Large Cell Carcinoma,train,553,kept
+000093 (3).png,Large Cell Carcinoma,train,554,kept
+000093 (4).png,Large Cell Carcinoma,train,555,kept
+000094 (2).png,Large Cell Carcinoma,train,556,kept
+000094 (3).png,Large Cell Carcinoma,train,557,kept
+000094 (4).png,Large Cell Carcinoma,train,558,kept
+000095 (2).png,Large Cell Carcinoma,train,559,kept
+000095 (3).png,Large Cell Carcinoma,train,560,kept
+000095 (4).png,Large Cell Carcinoma,train,561,kept
+000095.png,Large Cell Carcinoma,train,562,kept
+000097 (2).png,Large Cell Carcinoma,train,563,kept
+000097.png,Large Cell Carcinoma,train,564,kept
+000098 (3).png,Large Cell Carcinoma,train,565,kept
+000098 (4).png,Large Cell Carcinoma,train,566,kept
+000104 (2).png,Large Cell Carcinoma,train,567,kept
+000104.png,Large Cell Carcinoma,train,568,kept
+000105 (2).png,Large Cell Carcinoma,train,569,kept
+000105.png,Large Cell Carcinoma,train,570,kept
+000106 (2).png,Large Cell Carcinoma,train,571,kept
+000106.png,Large Cell Carcinoma,train,572,kept
+000133.png,Large Cell Carcinoma,train,573,kept
+000137.png,Large Cell Carcinoma,train,574,kept
+000143.png,Large Cell Carcinoma,train,575,kept
+000149.png,Large Cell Carcinoma,train,576,kept
+000150.png,Large Cell Carcinoma,train,577,kept
+000154.png,Large Cell Carcinoma,train,578,kept
+000159.png,Large Cell Carcinoma,train,579,kept
+000169.png,Large Cell Carcinoma,train,580,kept
+000172.png,Large Cell Carcinoma,train,581,kept
+000173.png,Large Cell Carcinoma,train,582,kept
+di1.png,Large Cell Carcinoma,train,583,kept
+l1.png,Large Cell Carcinoma,train,583,collapsed
+l2.png,Large Cell Carcinoma,train,584,kept
+l3.png,Large Cell Carcinoma,train,585,kept
+l4.png,Large Cell Carcinoma,train,586,dropped_conflicting_labels
+l5.png,Large Cell Carcinoma,train,587,kept
+l6.png,Large Cell Carcinoma,train,588,kept
+10 (2) - Copy.png,Normal,train,171,collapsed
+10 (2).png,Normal,train,171,collapsed
+10 - Copy (2) - Copy.png,Normal,train,172,collapsed
+10 - Copy (2).png,Normal,train,172,collapsed
+10 - Copy (3).png,Normal,train,171,collapsed
+10 - Copy - Copy.png,Normal,train,172,collapsed
+10 - Copy.png,Normal,train,172,collapsed
+10.png,Normal,train,171,collapsed
+11 (2) - Copy.png,Normal,train,173,collapsed
+11 (2).png,Normal,train,173,collapsed
+11 - Copy (2) - Copy.png,Normal,train,174,collapsed
+11 - Copy (2).png,Normal,train,174,collapsed
+11 - Copy (3).png,Normal,train,173,collapsed
+11 - Copy - Copy.png,Normal,train,174,collapsed
+11 - Copy.png,Normal,train,174,collapsed
+11.png,Normal,train,173,collapsed
+12 (2) - Copy.png,Normal,train,175,collapsed
+12 (2).png,Normal,train,175,collapsed
+12 - Copy (2) - Copy.png,Normal,train,176,collapsed
+12 - Copy (2).png,Normal,train,176,collapsed
+12 - Copy (3).png,Normal,train,177,collapsed
+12 - Copy - Copy.png,Normal,train,178,collapsed
+12 - Copy.png,Normal,train,178,collapsed
+12.png,Normal,train,177,collapsed
+13 (2) - Copy.png,Normal,train,589,kept
+13 (2).png,Normal,train,589,collapsed
+13 - Copy (2) - Copy.png,Normal,train,590,kept
+13 - Copy (2).png,Normal,train,590,collapsed
+13 - Copy (3).png,Normal,train,591,kept
+13 - Copy - Copy.png,Normal,train,592,kept
+13 - Copy.png,Normal,train,592,collapsed
+13.png,Normal,train,591,collapsed
+16 (2) - Copy.png,Normal,train,593,kept
+16 (2).png,Normal,train,593,collapsed
+16 - Copy (2) - Copy.png,Normal,train,594,kept
+16 - Copy (2).png,Normal,train,594,collapsed
+16 - Copy (3).png,Normal,train,595,kept
+16 - Copy - Copy.png,Normal,train,596,kept
+16 - Copy.png,Normal,train,596,collapsed
+16.png,Normal,train,595,collapsed
+17 (2) - Copy.png,Normal,train,597,kept
+17 (2).png,Normal,train,597,collapsed
+17 - Copy (2) - Copy.png,Normal,train,598,kept
+17 - Copy (2).png,Normal,train,598,collapsed
+17 - Copy (3).png,Normal,train,597,collapsed
+17 - Copy - Copy.png,Normal,train,599,kept
+17 - Copy.png,Normal,train,599,collapsed
+17.png,Normal,train,597,collapsed
+18 (2) - Copy.png,Normal,train,600,kept
+18 (2).png,Normal,train,600,collapsed
+18 - Copy (2) - Copy.png,Normal,train,601,kept
+18 - Copy (2).png,Normal,train,601,collapsed
+18 - Copy (3).png,Normal,train,601,collapsed
+18 - Copy - Copy.png,Normal,train,601,collapsed
+18 - Copy.png,Normal,train,601,collapsed
+18.png,Normal,train,601,collapsed
+19 (2) - Copy.png,Normal,train,602,kept
+19 (2).png,Normal,train,602,collapsed
+19 - Copy (2) - Copy.png,Normal,train,603,kept
+19 - Copy (2).png,Normal,train,603,collapsed
+19 - Copy (3).png,Normal,train,602,collapsed
+19 - Copy - Copy.png,Normal,train,602,collapsed
+19 - Copy.png,Normal,train,602,collapsed
+19.png,Normal,train,602,collapsed
+2 (2) - Copy.png,Normal,train,604,kept
+2 (2).png,Normal,train,604,collapsed
+2 - Copy (2) - Copy.png,Normal,train,605,kept
+2 - Copy (2).png,Normal,train,605,collapsed
+2 - Copy (3).png,Normal,train,605,collapsed
+2 - Copy - Copy.png,Normal,train,605,collapsed
+2 - Copy.png,Normal,train,605,collapsed
+2.png,Normal,train,605,collapsed
+20 (2) - Copy.png,Normal,train,606,kept
+20 (2).png,Normal,train,606,collapsed
+20 - Copy (2) - Copy.png,Normal,train,607,kept
+20 - Copy (2).png,Normal,train,607,collapsed
+20 - Copy (3).png,Normal,train,606,collapsed
+20 - Copy - Copy.png,Normal,train,607,collapsed
+20 - Copy.png,Normal,train,607,collapsed
+20.png,Normal,train,606,collapsed
+21 - Copy (2) - Copy.png,Normal,train,608,kept
+21 - Copy (2).png,Normal,train,608,collapsed
+21 - Copy - Copy.png,Normal,train,608,collapsed
+21 - Copy.png,Normal,train,608,collapsed
+3 (2) - Copy.png,Normal,train,609,kept
+3 (2).png,Normal,train,609,collapsed
+3 - Copy (2) - Copy.png,Normal,train,610,kept
+3 - Copy (2).png,Normal,train,610,collapsed
+3 - Copy (3).png,Normal,train,609,collapsed
+3 - Copy - Copy.png,Normal,train,610,collapsed
+3 - Copy.png,Normal,train,610,collapsed
+3.png,Normal,train,609,collapsed
+4 (2) - Copy.png,Normal,train,611,kept
+4 (2).png,Normal,train,611,collapsed
+4 - Copy (2) - Copy.png,Normal,train,612,kept
+4 - Copy (2).png,Normal,train,612,collapsed
+4 - Copy (3).png,Normal,train,611,collapsed
+4 - Copy - Copy.png,Normal,train,612,collapsed
+4 - Copy.png,Normal,train,612,collapsed
+4.png,Normal,train,611,collapsed
+5 (2) - Copy.png,Normal,train,613,kept
+5 (2).png,Normal,train,613,collapsed
+5 - Copy (2) - Copy.png,Normal,train,613,collapsed
+5 - Copy (2).png,Normal,train,613,collapsed
+5 - Copy (3).png,Normal,train,613,collapsed
+5 - Copy - Copy.png,Normal,train,613,collapsed
+5 - Copy.png,Normal,train,613,collapsed
+5.png,Normal,train,613,collapsed
+6 (2) - Copy.png,Normal,train,184,collapsed
+6 (2).png,Normal,train,184,collapsed
+6 - Copy (2) - Copy.png,Normal,train,185,collapsed
+6 - Copy (2).png,Normal,train,185,collapsed
+6 - Copy (3).png,Normal,train,184,collapsed
+6 - Copy - Copy.png,Normal,train,185,collapsed
+6 - Copy.png,Normal,train,185,collapsed
+6.png,Normal,train,184,collapsed
+7 (2) - Copy.png,Normal,train,186,collapsed
+7 (2).png,Normal,train,186,collapsed
+7 - Copy (2) - Copy.png,Normal,train,187,collapsed
+7 - Copy (2).png,Normal,train,187,collapsed
+7 - Copy (3).png,Normal,train,186,collapsed
+7 - Copy - Copy.png,Normal,train,187,collapsed
+7 - Copy.png,Normal,train,187,collapsed
+7.png,Normal,train,186,collapsed
+8 (2) - Copy.png,Normal,train,188,collapsed
+8 (2).png,Normal,train,188,collapsed
+8 - Copy (2) - Copy.png,Normal,train,189,collapsed
+8 - Copy (2).png,Normal,train,189,collapsed
+8 - Copy (3).png,Normal,train,188,collapsed
+8 - Copy - Copy.png,Normal,train,189,collapsed
+8 - Copy.png,Normal,train,189,collapsed
+8.png,Normal,train,188,collapsed
+n6 (2) - Copy.jpg,Normal,train,614,kept
+n6 (2).jpg,Normal,train,614,collapsed
+n6 - Copy.jpg,Normal,train,614,collapsed
+n6.jpg,Normal,train,614,collapsed
+n7 (2) - Copy.png,Normal,train,615,kept
+n7 (2).png,Normal,train,615,collapsed
+n7 - Copy.png,Normal,train,615,collapsed
+n7.png,Normal,train,615,collapsed
+n8 (2) - Copy.jpg,Normal,train,184,collapsed
+n8 (2).jpg,Normal,train,184,collapsed
+n8 - Copy.jpg,Normal,train,184,collapsed
+n8.jpg,Normal,train,184,collapsed
+n9 (2) - Copy.jpg,Normal,train,616,kept
+n9 (2).jpg,Normal,train,616,collapsed
+n9 - Copy.jpg,Normal,train,616,collapsed
+n9.jpg,Normal,train,616,collapsed
+000002 (4).png,Squamous Cell Carcinoma,train,617,kept
+000002 (6).png,Squamous Cell Carcinoma,train,618,kept
+000003.png,Squamous Cell Carcinoma,train,619,kept
+000004 (4).png,Squamous Cell Carcinoma,train,620,kept
+000004 (5).png,Squamous Cell Carcinoma,train,621,kept
+000004 (7).png,Squamous Cell Carcinoma,train,622,kept
+000006 (4).png,Squamous Cell Carcinoma,train,623,kept
+000006.png,Squamous Cell Carcinoma,train,624,kept
+000007 (4).png,Squamous Cell Carcinoma,train,625,kept
+000007.png,Squamous Cell Carcinoma,train,626,kept
+000008 (3).png,Squamous Cell Carcinoma,train,627,kept
+000009 (2).png,Squamous Cell Carcinoma,train,628,kept
+000010 (6).png,Squamous Cell Carcinoma,train,629,kept
+000013 (6).png,Squamous Cell Carcinoma,train,630,kept
+000015 (5).png,Squamous Cell Carcinoma,train,631,kept
+000015 (7).png,Squamous Cell Carcinoma,train,632,kept
+000016 (3).png,Squamous Cell Carcinoma,train,633,kept
+000017 (4).png,Squamous Cell Carcinoma,train,634,kept
+000018 (6).png,Squamous Cell Carcinoma,train,635,kept
+000024 (5).png,Squamous Cell Carcinoma,train,636,kept
+000024 (7).png,Squamous Cell Carcinoma,train,637,kept
+000027 (2).png,Squamous Cell Carcinoma,train,638,kept
+000028 (4).png,Squamous Cell Carcinoma,train,639,kept
+000028 (5).png,Squamous Cell Carcinoma,train,640,kept
+000028 (7).png,Squamous Cell Carcinoma,train,641,kept
+000029 (4).png,Squamous Cell Carcinoma,train,642,kept
+000030 (2).png,Squamous Cell Carcinoma,train,643,kept
+000030 (5).png,Squamous Cell Carcinoma,train,644,kept
+000030 (7).png,Squamous Cell Carcinoma,train,645,kept
+000032.png,Squamous Cell Carcinoma,train,646,kept
+000033.png,Squamous Cell Carcinoma,train,647,kept
+000035 (5).png,Squamous Cell Carcinoma,train,648,kept
+000035.png,Squamous Cell Carcinoma,train,649,kept
+000036 (4).png,Squamous Cell Carcinoma,train,650,kept
+000037 (2).png,Squamous Cell Carcinoma,train,651,kept
+000038 (2).png,Squamous Cell Carcinoma,train,652,kept
+000038 (5).png,Squamous Cell Carcinoma,train,653,kept
+000038 (7).png,Squamous Cell Carcinoma,train,654,kept
+000041 (4).png,Squamous Cell Carcinoma,train,655,kept
+000043 (3).png,Squamous Cell Carcinoma,train,656,kept
+000043.png,Squamous Cell Carcinoma,train,657,kept
+000044 (2).png,Squamous Cell Carcinoma,train,658,kept
+000046 (4).png,Squamous Cell Carcinoma,train,659,kept
+000046 (5).png,Squamous Cell Carcinoma,train,660,kept
+000046 (6).png,Squamous Cell Carcinoma,train,661,kept
+000046 (7).png,Squamous Cell Carcinoma,train,662,kept
+000048 (5).png,Squamous Cell Carcinoma,train,663,kept
+000048 (7).png,Squamous Cell Carcinoma,train,664,kept
+000048.png,Squamous Cell Carcinoma,train,665,kept
+000049 (3).png,Squamous Cell Carcinoma,train,666,kept
+000050 (2).png,Squamous Cell Carcinoma,train,667,kept
+000050 (6).png,Squamous Cell Carcinoma,train,668,kept
+000051 (3).png,Squamous Cell Carcinoma,train,669,kept
+000052 (4).png,Squamous Cell Carcinoma,train,670,kept
+000053 (6).png,Squamous Cell Carcinoma,train,671,kept
+000053.png,Squamous Cell Carcinoma,train,672,kept
+000054 (3).png,Squamous Cell Carcinoma,train,673,kept
+000054.png,Squamous Cell Carcinoma,train,674,kept
+000055 (2).png,Squamous Cell Carcinoma,train,675,kept
+000055 (3).png,Squamous Cell Carcinoma,train,676,kept
+000056 (5).png,Squamous Cell Carcinoma,train,677,kept
+000056 (7).png,Squamous Cell Carcinoma,train,678,kept
+000057 (3).png,Squamous Cell Carcinoma,train,679,kept
+000057 (4).png,Squamous Cell Carcinoma,train,680,kept
+000057 (5).png,Squamous Cell Carcinoma,train,681,kept
+000057 (6).png,Squamous Cell Carcinoma,train,682,kept
+000057 (7).png,Squamous Cell Carcinoma,train,683,kept
+000058 (3).png,Squamous Cell Carcinoma,train,684,kept
+000058 (5).png,Squamous Cell Carcinoma,train,685,kept
+000058 (7).png,Squamous Cell Carcinoma,train,686,kept
+000058.png,Squamous Cell Carcinoma,train,687,kept
+000060 (2).png,Squamous Cell Carcinoma,train,688,kept
+000062 (5).png,Squamous Cell Carcinoma,train,689,kept
+000062 (7).png,Squamous Cell Carcinoma,train,690,kept
+000063 (3).png,Squamous Cell Carcinoma,train,691,kept
+000063 (6).png,Squamous Cell Carcinoma,train,692,kept
+000063.png,Squamous Cell Carcinoma,train,693,kept
+000064 (4).png,Squamous Cell Carcinoma,train,694,kept
+000065 (5).png,Squamous Cell Carcinoma,train,695,kept
+000065 (7).png,Squamous Cell Carcinoma,train,696,kept
+000066 (2).png,Squamous Cell Carcinoma,train,697,kept
+000066.png,Squamous Cell Carcinoma,train,698,kept
+000067 (2).png,Squamous Cell Carcinoma,train,699,kept
+000067 (3).png,Squamous Cell Carcinoma,train,700,kept
+000067 (5).png,Squamous Cell Carcinoma,train,701,kept
+000067 (7).png,Squamous Cell Carcinoma,train,702,kept
+000068 (4).png,Squamous Cell Carcinoma,train,703,kept
+000069 (2).png,Squamous Cell Carcinoma,train,704,kept
+000070 (2).png,Squamous Cell Carcinoma,train,705,kept
+000070.png,Squamous Cell Carcinoma,train,706,kept
+000071 (3).png,Squamous Cell Carcinoma,train,707,kept
+000073 (6).png,Squamous Cell Carcinoma,train,708,kept
+000074 (5).png,Squamous Cell Carcinoma,train,709,kept
+000074 (6).png,Squamous Cell Carcinoma,train,710,kept
+000074 (7).png,Squamous Cell Carcinoma,train,711,kept
+000075.png,Squamous Cell Carcinoma,train,712,kept
+000077 (2).png,Squamous Cell Carcinoma,train,713,kept
+000077 (4).png,Squamous Cell Carcinoma,train,714,kept
+000077 (5).png,Squamous Cell Carcinoma,train,715,kept
+000078 (5).png,Squamous Cell Carcinoma,train,716,kept
+000078 (7).png,Squamous Cell Carcinoma,train,717,kept
+000078.png,Squamous Cell Carcinoma,train,718,kept
+000079 (5).png,Squamous Cell Carcinoma,train,719,kept
+000079 (7).png,Squamous Cell Carcinoma,train,720,kept
+000079.png,Squamous Cell Carcinoma,train,721,kept
+000081 (3).png,Squamous Cell Carcinoma,train,722,kept
+000081 (6).png,Squamous Cell Carcinoma,train,723,kept
+000081.png,Squamous Cell Carcinoma,train,724,kept
+000082 (3).png,Squamous Cell Carcinoma,train,725,kept
+000082 (4).png,Squamous Cell Carcinoma,train,726,kept
+000083 (2).png,Squamous Cell Carcinoma,train,727,kept
+000083 (5).png,Squamous Cell Carcinoma,train,728,kept
+000083 (6).png,Squamous Cell Carcinoma,train,729,kept
+000083 (7).png,Squamous Cell Carcinoma,train,730,kept
+000084 (3).png,Squamous Cell Carcinoma,train,731,kept
+000084 (5).png,Squamous Cell Carcinoma,train,732,kept
+000084 (7).png,Squamous Cell Carcinoma,train,733,kept
+000085.png,Squamous Cell Carcinoma,train,734,kept
+000088.png,Squamous Cell Carcinoma,train,735,kept
+000089 (4).png,Squamous Cell Carcinoma,train,736,kept
+000090 (6).png,Squamous Cell Carcinoma,train,737,kept
+000091 (5).png,Squamous Cell Carcinoma,train,738,kept
+000091 (7).png,Squamous Cell Carcinoma,train,739,kept
+000093.png,Squamous Cell Carcinoma,train,740,kept
+000094 (3).png,Squamous Cell Carcinoma,train,741,kept
+000094.png,Squamous Cell Carcinoma,train,742,kept
+000096 (2).png,Squamous Cell Carcinoma,train,743,kept
+000096.png,Squamous Cell Carcinoma,train,744,kept
+000099 (2).png,Squamous Cell Carcinoma,train,745,kept
+000099 (3).png,Squamous Cell Carcinoma,train,746,kept
+000100 (4).png,Squamous Cell Carcinoma,train,747,kept
+000101 (3).png,Squamous Cell Carcinoma,train,748,kept
+000103.png,Squamous Cell Carcinoma,train,749,kept
+000104 (2).png,Squamous Cell Carcinoma,train,750,kept
+000104.png,Squamous Cell Carcinoma,train,751,kept
+000105 (5).png,Squamous Cell Carcinoma,train,752,kept
+000105 (7).png,Squamous Cell Carcinoma,train,753,kept
+000106 (3).png,Squamous Cell Carcinoma,train,754,kept
+000106 (4).png,Squamous Cell Carcinoma,train,755,kept
+000106 (5).png,Squamous Cell Carcinoma,train,756,kept
+000106 (6).png,Squamous Cell Carcinoma,train,757,kept
+000106 (7).png,Squamous Cell Carcinoma,train,758,kept
+000120 (2).png,Squamous Cell Carcinoma,train,759,kept
+000120 (4).png,Squamous Cell Carcinoma,train,760,kept
+000120 (6).png,Squamous Cell Carcinoma,train,761,kept
+000121 (2).png,Squamous Cell Carcinoma,train,762,kept
+000121.png,Squamous Cell Carcinoma,train,763,kept
+000122 (3).png,Squamous Cell Carcinoma,train,764,kept
+000122.png,Squamous Cell Carcinoma,train,765,kept
+sq1.png,Squamous Cell Carcinoma,train,766,kept
+sq2.png,Squamous Cell Carcinoma,train,586,dropped_conflicting_labels
+sq3.png,Squamous Cell Carcinoma,train,767,kept
+sq4.png,Squamous Cell Carcinoma,train,767,collapsed
+sq5.png,Squamous Cell Carcinoma,train,768,kept
+sq6.png,Squamous Cell Carcinoma,train,768,collapsed
+000108 (7).png,Adenocarcinoma,val,769,kept
+000108 (8).png,Adenocarcinoma,val,770,kept
+000109 (3).png,Adenocarcinoma,val,771,kept
+000109 (4).png,Adenocarcinoma,val,772,kept
+000109 (8).png,Adenocarcinoma,val,773,kept
+000110 (7).png,Adenocarcinoma,val,774,kept
+000111 (2).png,Adenocarcinoma,val,775,kept
+000112 (2).png,Adenocarcinoma,val,776,kept
+000112 (9).png,Adenocarcinoma,val,777,kept
+000113 (3).png,Adenocarcinoma,val,778,kept
+000113.png,Adenocarcinoma,val,779,kept
+000114 (10).png,Adenocarcinoma,val,780,kept
+000114.png,Adenocarcinoma,val,781,kept
+000115 (2).png,Adenocarcinoma,val,782,kept
+000115 (5).png,Adenocarcinoma,val,783,kept
+000115 (9).png,Adenocarcinoma,val,784,kept
+000115.png,Adenocarcinoma,val,785,kept
+000116 (3).png,Adenocarcinoma,val,786,kept
+000116 (5).png,Adenocarcinoma,val,787,kept
+000116 (8).png,Adenocarcinoma,val,788,kept
+000116 (9).png,Adenocarcinoma,val,789,kept
+000117 (6).png,Adenocarcinoma,val,790,kept
+000117.png,Adenocarcinoma,val,791,kept
+000108 (2).png,Large Cell Carcinoma,val,792,kept
+000108.png,Large Cell Carcinoma,val,793,kept
+000109.png,Large Cell Carcinoma,val,794,kept
+000110 (2).png,Large Cell Carcinoma,val,795,kept
+000110.png,Large Cell Carcinoma,val,796,kept
+000111 (2).png,Large Cell Carcinoma,val,797,kept
+000111.png,Large Cell Carcinoma,val,798,kept
+000112.png,Large Cell Carcinoma,val,799,kept
+000113 (2).png,Large Cell Carcinoma,val,800,kept
+000113.png,Large Cell Carcinoma,val,801,kept
+000114.png,Large Cell Carcinoma,val,802,kept
+000115 (3).png,Large Cell Carcinoma,val,803,kept
+000115.png,Large Cell Carcinoma,val,804,kept
+000116.png,Large Cell Carcinoma,val,805,kept
+000118 (2).png,Large Cell Carcinoma,val,806,kept
+000120.png,Large Cell Carcinoma,val,807,kept
+000122.png,Large Cell Carcinoma,val,808,kept
+000126.png,Large Cell Carcinoma,val,809,kept
+000128.png,Large Cell Carcinoma,val,810,kept
+000130.png,Large Cell Carcinoma,val,811,kept
+000131.png,Large Cell Carcinoma,val,812,kept
+003828_02_01_174.png,Normal,val,813,kept
+004007_01_01_519.png,Normal,val,814,kept
+004162_01_01_150.png,Normal,val,815,kept
+4 (2).png,Normal,val,611,collapsed
+4 - Copy (2).png,Normal,val,612,collapsed
+5.png,Normal,val,613,collapsed
+6 - Copy (2) - Copy.png,Normal,val,185,collapsed
+6 - Copy (3).png,Normal,val,184,collapsed
+6 - Copy.png,Normal,val,185,collapsed
+7 - Copy (2).png,Normal,val,187,collapsed
+7 - Copy (3).png,Normal,val,186,collapsed
+7.png,Normal,val,186,collapsed
+8 - Copy (3).png,Normal,val,188,collapsed
+000108 (3).png,Squamous Cell Carcinoma,val,816,kept
+000110 (6).png,Squamous Cell Carcinoma,val,817,kept
+000111.png,Squamous Cell Carcinoma,val,818,kept
+000112.png,Squamous Cell Carcinoma,val,819,kept
+000114 (4).png,Squamous Cell Carcinoma,val,820,kept
+000114 (6).png,Squamous Cell Carcinoma,val,821,kept
+000115 (2).png,Squamous Cell Carcinoma,val,822,kept
+000115 (5).png,Squamous Cell Carcinoma,val,823,kept
+000116 (2).png,Squamous Cell Carcinoma,val,824,kept
+000117 (4).png,Squamous Cell Carcinoma,val,825,kept
+000117 (6).png,Squamous Cell Carcinoma,val,826,kept
+000118 (4).png,Squamous Cell Carcinoma,val,827,kept
+000118 (5).png,Squamous Cell Carcinoma,val,828,kept
+000119 (5).png,Squamous Cell Carcinoma,val,829,kept
+000119.png,Squamous Cell Carcinoma,val,830,kept

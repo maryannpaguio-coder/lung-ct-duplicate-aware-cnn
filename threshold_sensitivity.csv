@@ -1,0 +1,6 @@
+threshold,groups,images in groups of size>1,largest group
+0.999,831,218,13
+0.99,818,221,17
+0.98,815,225,17
+0.95,778,286,24
+0.9,591,549,50

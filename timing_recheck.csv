@@ -1,0 +1,9 @@
+Model,Params_M,ms_per_image_mean,ms_per_image_SD,ms_per_image_median
+MobileNetV2,2.26,42.3,11.5,35.2
+MobileNetV3Large,3.0,44.6,23.5,31.4
+EfficientNetB0,4.05,67.6,13.3,61.1
+EfficientNetV2S,20.34,161.4,34.9,139.9
+ResNet50,23.6,180.7,30.9,176.6
+DenseNet121,7.04,182.4,35.1,166.4
+VGG16,14.72,677.9,73.3,681.5
+ConvNeXtTiny,27.82,1822.6,92.4,1809.4
